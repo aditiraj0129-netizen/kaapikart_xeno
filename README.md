@@ -431,9 +431,9 @@ These are real problems found while building and testing. Each fix is in the cod
 
 ## How AI was used
 
-The assignment allows AI tools, and I used an AI assistant throughout this project. I used Ai as an assistant 
+The assignment allows AI tools, and I used an AI assistant gpt. I used Ai as an assistant 
 
-These decisions were mine:
+All decisions were mine and i can take the ownership of my work:
 
 - building a working tool instead of a written-only answer, and choosing the stack (Python, Streamlit, SQLite, pytest) and deployment with full plan and prototype building of kaapicart;
 - what each part had to do: the four data-quality categories, never merging conflicting identities, the configurable reference date and inactivity period, and keeping the referral request out of scope;
