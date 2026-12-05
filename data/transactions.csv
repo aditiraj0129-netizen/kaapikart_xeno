@@ -1,0 +1,16 @@
+bill_id,mobile,bill_date,store,channel,amount,type,original_bill_id
+B1,9876543210,2026-01-10,Indiranagar,Store,1200,Purchase,
+B2,919876543210,2026-02-14,Website,Website,2450,Purchase,
+B3,9876543210,2026-03-05,Indiranagar,Store,1800,Purchase,
+B4,9876543210,2026-03-20,Koramangala,Store,960,Purchase,
+B5,919876543210,2026-04-02,Website,Website,735,Purchase,
+B6,9876543210,2026-04-10,Koramangala,Store,960,Return,B4
+T101,+91 98450 11223,2026-05-28,Koramangala,Store,540,Purchase,
+T102,9003456789,2026-05-30,Adyar,Store,420,Purchase,
+T103,9003456789,2026-06-08,Adyar,Store,380,Purchase,
+T104,7012345678,2026-03-18,Website,Website,1150,Purchase,
+T105,8123456789,2026-02-20,Koramangala,Store,650,Purchase,
+T106,8123456789,2026-03-25,Koramangala,Store,300,Purchase,
+T107,98765,2026-04-05,T Nagar,Store,260,Purchase,
+T108,9999999999,2026-01-02,Indiranagar,Store,10,Purchase,
+T109,94455 66778,2026-06-09,Adyar,Store,640,Purchase,
